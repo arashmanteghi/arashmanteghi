@@ -26,7 +26,7 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace;
 <text x="440" y="104" font-size="24" class="b">25</text>
 <text x="440" y="128" font-size="11" class="m">best day</text></g>
 <g class="fade" style="animation-delay:0.4s"><rect x="560" y="66" width="122" height="76" rx="8" fill="var(--soft)" stroke="var(--line)"/>
-<text x="574" y="104" font-size="24" class="b">695</text>
+<text x="574" y="104" font-size="24" class="b">694</text>
 <text x="574" y="128" font-size="11" class="m">stars earned</text></g>
 <g class="fade" style="animation-delay:0.5s"><rect x="694" y="66" width="122" height="76" rx="8" fill="var(--soft)" stroke="var(--line)"/>
 <text x="708" y="104" font-size="24" class="b">10</text>
